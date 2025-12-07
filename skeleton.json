@@ -1,0 +1,75 @@
+{
+  "id": "authorYYYY_short_name",
+  "title": "Full paper title here",
+  "authors": [
+    "First Author",
+    "Second Author"
+  ],
+  "year": 2024,
+  "venue": "Conference / Journal / arXiv",
+  "link": "https://paper-url",
+  "code": "https://github.com/repo-or-empty-string",
+
+  "pillars": [
+    "uncertainty"
+    /* allowed: "evaluation-survey", "uncertainty", "reliability", "robustness", "resource" */
+  ],
+
+  "subtopics": [
+    "uncertainty-estimation"
+    /* examples:
+       under evaluation-survey: "survey-eval", "survey-uncertainty", "survey-robustness", "survey-trustworthiness"
+       under uncertainty: "uncertainty-estimation", "calibration", "ambiguity", "confidence", "active-learning"
+       under reliability: "hallucination", "truthfulness", "reasoning", "prompt-engineering",
+                          "instruction-rlhf", "tools-apis", "fine-tuning"
+       under robustness: "invariance", "distribution-shift", "ood",
+                         "adaptation-generalization", "adversarial", "attribution", "causality"
+    */
+  ],
+
+  "method_family": [
+    "token-probability"
+    /* examples: "token-probability", "semantic-diversity", "conformal",
+                 "bayesian", "ensemble", "verbalized", "supervised-head",
+                 "graph-based", "attention-based", "input-perturbation",
+                 "mc-sampling", "post-hoc-calibration", "other" */
+  ],
+
+  "access_level": [
+    "api-black-box"
+    /* allowed: "api-black-box", "logits-open", "weights-open", "ensemble-required" */
+  ],
+
+  "uncertainty_scope": [
+    "total"
+    /* allowed: "epistemic", "aleatoric", "total", "decomposition" */
+  ],
+
+  "usage": [
+    "abstention"
+    /* examples: "abstention", "calibration", "re-ranking",
+                 "self-correction", "ood-detection", "active-learning",
+                 "safety-filtering", "evaluation-only" */
+  ],
+
+  "task_types": [
+    "qa"
+    /* examples: "qa", "reasoning", "nlg", "classification",
+                 "code", "safety-toxicity", "retrieval-rag",
+                 "explanations", "other" */
+  ],
+
+  "modalities": [
+    "text"
+    /* allowed: "text", "vision-text", "audio-text", "speech-only", "other" */
+  ],
+
+  "evaluation_axes": [
+    "calibration-ece"
+    /* examples: "calibration-ece", "brier-nll", "selective-classification",
+                 "ranking-auroc", "ood-benchmarks", "robustness-attacks",
+                 "human-uncertainty", "benchmark-suite" */
+  ],
+
+  "notes": "1–3 line human summary or any extra info."
+}

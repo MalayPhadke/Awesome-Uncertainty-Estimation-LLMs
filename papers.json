@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kuhn2023_semantic_uncertainty",
+    "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+    "authors": [
+      "Lorenz Kuhn",
+      "Yarin Gal",
+      "Sebastian Farquhar"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "link": "https://arxiv.org/abs/2302.09664",
+    "code": "https://github.com/lorenzkuhn/semantic-uncertainty",
+    "pillars": [
+      "uncertainty"
+    ],
+    "subtopics": [
+      "uncertainty-estimation"
+    ],
+    "method_family": [
+      "semantic-diversity"
+    ],
+    "access_level": [
+      "api-black-box"
+    ],
+    "uncertainty_scope": [
+      "epistemic"
+    ],
+    "usage": [
+      "abstention"
+    ],
+    "task_types": [
+      "nlg",
+      "qa"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "evaluation_axes": [
+      "selective-classification"
+    ],
+    "notes": "Introduces 'semantic entropy' to measure uncertainty in NLG by accounting for linguistic invariances (different sentences meaning the same thing). Aims to improve trustworthiness of LLM outputs, especially for tasks like QA."
+  }
+]
