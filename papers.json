@@ -1,44 +1,159 @@
 [
-  {
-    "id": "kuhn2023_semantic_uncertainty",
-    "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
-    "authors": [
-      "Lorenz Kuhn",
-      "Yarin Gal",
-      "Sebastian Farquhar"
-    ],
-    "year": 2023,
-    "venue": "arXiv",
-    "link": "https://arxiv.org/abs/2302.09664",
-    "code": "https://github.com/lorenzkuhn/semantic-uncertainty",
-    "pillars": [
-      "uncertainty"
-    ],
-    "subtopics": [
-      "uncertainty-estimation"
-    ],
-    "method_family": [
-      "semantic-diversity"
-    ],
-    "access_level": [
-      "api-black-box"
-    ],
-    "uncertainty_scope": [
-      "epistemic"
-    ],
-    "usage": [
-      "abstention"
-    ],
-    "task_types": [
-      "nlg",
-      "qa"
-    ],
-    "modalities": [
-      "text"
-    ],
-    "evaluation_axes": [
-      "selective-classification"
-    ],
-    "notes": "Introduces 'semantic entropy' to measure uncertainty in NLG by accounting for linguistic invariances (different sentences meaning the same thing). Aims to improve trustworthiness of LLM outputs, especially for tasks like QA."
-  }
+    {
+        "id": "walha2025_spectral",
+        "title": "Fine-Grained Uncertainty Decomposition in Large Language Models: A Spectral Approach",
+        "authors": [
+            "Nassim Walha",
+            "Sebastian G. Gruber",
+            "Thomas Decker",
+            "Yinchong Yang",
+            "Alireza Javanmardi",
+            "Eyke Hüllermeier",
+            "Florian Buettner"
+        ],
+        "year": 2025,
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2509.22272v2",
+        "code": "https://smplu.link/spectralUncertainty",
+        "pillars": [
+            "uncertainty",
+            "reliability"
+        ],
+        "subtopics": [
+            "uncertainty-estimation",
+            "ambiguity",
+            "calibration"
+        ],
+        "method_family": [
+            "other",
+            "semantic-diversity"
+        ],
+        "access_level": [
+            "logits-open"
+        ],
+        "uncertainty_scope": [
+            "aleatoric",
+            "epistemic"
+        ],
+        "usage": [
+            "calibration",
+            "ood-detection"
+        ],
+        "task_types": [
+            "qa"
+        ],
+        "modalities": [
+            "text"
+        ],
+        "evaluation_axes": [
+            "calibration-ece",
+            "ood-benchmarks"
+        ],
+        "notes": "This paper introduces Spectral Uncertainty, a novel approach for quantifying and decomposing uncertainty in LLMs into aleatoric and epistemic components using Von Neumann entropy. It incorporates a fine-grained representation of semantic similarity to differentiate among semantic interpretations. Empirical results demonstrate that Spectral Uncertainty outperforms state-of-the-art methods in estimating both aleatoric and total uncertainty."
+    },
+    {
+        "id": "vazhentsev2025_tokenlevel",
+        "title": "Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models",
+        "authors": [
+            "Artem Vazhentsev",
+            "Lyudmila Rvanova",
+            "Ivan Lazichny",
+            "Alexander Panchenko",
+            "Maxim Panov",
+            "Timothy Baldwin",
+            "Artem Shelmanov"
+        ],
+        "year": 2025,
+        "venue": "ACL",
+        "link": "https://aclanthology.org/2025.naacl-long.113/",
+        "code": "https://github.com/acl-org/acl-anthology/",
+        "pillars": [
+            "uncertainty",
+            "reliability"
+        ],
+        "subtopics": [
+            "uncertainty-estimation",
+            "truthfulness",
+            "calibration"
+        ],
+        "method_family": [
+            "other",
+            "supervised-head"
+        ],
+        "access_level": [
+            "logits-open"
+        ],
+        "uncertainty_scope": [
+            "total"
+        ],
+        "usage": [
+            "abstention",
+            "calibration",
+            "ood-detection"
+        ],
+        "task_types": [
+            "nlg",
+            "qa"
+        ],
+        "modalities": [
+            "text"
+        ],
+        "evaluation_axes": [
+            "calibration-ece",
+            "ood-benchmarks",
+            "ranking-auroc"
+        ],
+        "notes": "This paper adapts density-based techniques, specifically Mahalanobis Distance (MD), for uncertainty quantification (UQ) in large language models (LLMs). It introduces a supervised method that extracts token embeddings, computes MD scores, and uses linear regression to provide robust uncertainty scores. The method demonstrates improved performance over existing UQ methods in sequence-level selective generation and claim-level fact-checking tasks, with strong generalization to out-of-domain data."
+    },
+    {
+        "id": "kuhn2023_semantic",
+        "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+        "authors": [
+            "Lorenz Kuhn",
+            "Yarin Gal",
+            "Sebastian Farquhar"
+        ],
+        "year": 2023,
+        "venue": "arXiv",
+        "link": "https://arxiv.org/abs/2302.09664",
+        "code": "",
+        "pillars": [
+            "uncertainty",
+            "reliability"
+        ],
+        "subtopics": [
+            "uncertainty-estimation",
+            "calibration",
+            "ambiguity"
+        ],
+        "method_family": [
+            "other",
+            "semantic-diversity"
+        ],
+        "access_level": [
+            "logits-open"
+        ],
+        "uncertainty_scope": [
+            "total",
+            "decomposition"
+        ],
+        "usage": [
+            "calibration",
+            "ood-detection",
+            "abstention"
+        ],
+        "task_types": [
+            "qa",
+            "nlg"
+        ],
+        "modalities": [
+            "text"
+        ],
+        "evaluation_axes": [
+            "ranking-auroc",
+            "calibration-ece",
+            "ood-benchmarks"
+        ],
+        "notes": "The paper introduces semantic entropy, a novel uncertainty measure for NLG that incorporates linguistic invariances to address the challenge of semantic equivalence. It clusters semantically equivalent sequences and computes entropy over the meaning-distribution, improving uncertainty estimation compared to standard entropy measures. The method is unsupervised and works with off-the-shelf language models, showing improved performance on question answering datasets."
+    }
 ]
